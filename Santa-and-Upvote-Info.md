@@ -2,7 +2,7 @@
 > sudo launchctl unload /Library/LaunchDaemons/com.google.santad.plist
 
 ### Diffing against google/upvote/master
-> https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:fbn
+> https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:master
 
 replace the sha1 with the last merged sha1
 
