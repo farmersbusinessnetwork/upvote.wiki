@@ -1,7 +1,4 @@
 ## Todo
-- [ ] merge our FBN branch to our master branch and delete our FBN branch.  To see our changes we can run this: https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:fbn  where in this case I put the SHA1 of the last commit that was merged (i can create script to facilitate this)
-
-- [ ] create a deploy script which will ensure that certain critical changes are in the branch
 - [ ] Enable periodic DB backups in google land, research how to roll back.
 - [ ] Research rolling back a GAE deploy
 - [ ] Create wiki with emergency instructions
