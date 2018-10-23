@@ -11,3 +11,4 @@
 - [ ] How to work with service account: https://github.com/google/upvote/issues/16
 - [ ] Prevent upvote controlling client mode: https://github.com/google/upvote/issues/11
 - [ ] Fix Awaiting Votes view: https://github.com/google/upvote/issues/10
+- [] FBN Enhancements: https://github.com/google/upvote/issues/24
