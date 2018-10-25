@@ -1,7 +1,13 @@
-## Todo
-- [ ] Enable periodic DB backups in google land, research how to roll back.
-- [ ] Research rolling back a GAE deploy
+## General TODO
+- [ ] Research how to roll back datastore backups
 - [ ] Create wiki with emergency instructions
+
+## Auth TODO
+- [ ] Enable santa client auth
+  - [ ] Enable code in upvote (ValidateClient)
+  - [ ] Enable client validation in santa (ClientAuthCertificateIssuerCN: https://santa.readthedocs.io/en/latest/deployment/configuration/)
+- Restrict login to upvote to FBN employees (see IAP: https://console.cloud.google.com/security/iap?orgonly=true&supportedpurview=project&project=santaupvote&organizationId=485344983296&folder).  Tricky thing is how to get this to work with santad sync
+- have santa use full email addresses as primary user for host
 
 ## Bugs Logged against Google
 - [ ] Their "emergency" button/mode doesn't say what to does, and does not seem to work: https://github.com/google/upvote/issues/22
@@ -11,4 +17,4 @@
 - [ ] How to work with service account: https://github.com/google/upvote/issues/16
 - [ ] Prevent upvote controlling client mode: https://github.com/google/upvote/issues/11
 - [ ] Fix Awaiting Votes view: https://github.com/google/upvote/issues/10
-- [] FBN Enhancements: https://github.com/google/upvote/issues/24
+- [ ] FBN Enhancements: https://github.com/google/upvote/issues/24
