@@ -6,7 +6,7 @@
 - [ ] Enable santa client auth
   - [ ] Enable code in upvote (ValidateClient)
   - [ ] Enable client validation in santa (ClientAuthCertificateIssuerCN: https://santa.readthedocs.io/en/latest/deployment/configuration/)
-- Restrict login to upvote to FBN employees (see IAP: https://console.cloud.google.com/security/iap?orgonly=true&supportedpurview=project&project=santaupvote&organizationId=485344983296&folder).  Tricky thing is how to get this to work with santad sync
+- [x] Restrict login to upvote to FBN employees (see IAP: https://console.cloud.google.com/security/iap?orgonly=true&supportedpurview=project&project=santaupvote&organizationId=485344983296&folder).  Actually did this via application settings: https://console.cloud.google.com/appengine/settings?organizationId=485344983296&project=santaupvote
 - have santa use full email addresses as primary user for host
 
 ## Security
