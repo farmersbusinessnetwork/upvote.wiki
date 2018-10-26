@@ -1,11 +1,15 @@
-### Santa Docs
-- https://santa.readthedocs.io/en/latest/
-
-## Upvote backup/restore
-We're currently doing bi-weekly backups, configured via `cron.yaml`.  In order to see, and restore a backup go to https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote, and then click `Open Datastore Admin`.  There you can see a list of the backups and restore any of them
+## Santa
 
 ### Disable Santa Locally
 > sudo launchctl unload /Library/LaunchDaemons/com.google.santad.plist
+
+### Santa Docs
+- https://santa.readthedocs.io/en/latest/
+
+## Upvote
+
+### Backup/Restore
+We're currently doing bi-weekly backups, configured via `cron.yaml`.  In order to see, and restore a backup go to https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote, and then click `Open Datastore Admin`.  There you can see a list of the backups and restore any of them
 
 ### Diffing against google/upvote/master
 > https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:master
