@@ -1,3 +1,6 @@
+### Santa Docs
+- https://santa.readthedocs.io/en/latest/
+
 ### Disable Santa Locally
 > sudo launchctl unload /Library/LaunchDaemons/com.google.santad.plist
 
