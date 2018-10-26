@@ -9,6 +9,9 @@
 - Restrict login to upvote to FBN employees (see IAP: https://console.cloud.google.com/security/iap?orgonly=true&supportedpurview=project&project=santaupvote&organizationId=485344983296&folder).  Tricky thing is how to get this to work with santad sync
 - have santa use full email addresses as primary user for host
 
+## Security
+- Best Practices: https://cloud.google.com/iap/docs/concepts-best-practices
+
 ## Bugs Logged against Google
 - [ ] Their "emergency" button/mode doesn't say what to does, and does not seem to work: https://github.com/google/upvote/issues/22
 - [ ] Updating default client mode causes all hosts to get reset: https://github.com/google/upvote/issues/21
