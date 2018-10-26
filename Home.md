@@ -10,7 +10,7 @@
 - have santa use full email addresses as primary user for host
 
 ## Security
-- Best Practices: https://cloud.google.com/iap/docs/concepts-best-practices
+- Best Practices: 
 
 ## Bugs Logged against Google
 - [ ] Their "emergency" button/mode doesn't say what to does, and does not seem to work: https://github.com/google/upvote/issues/22
