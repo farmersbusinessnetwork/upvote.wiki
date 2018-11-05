@@ -1,7 +1,9 @@
-## General TODO
-- [ ] Research how to roll back datastore backups
-- [ ] Create wiki with emergency instructions
+# Santa
 
+### Santa Docs
+- https://santa.readthedocs.io/en/latest/
+
+## Upvote
 ## Auth TODO
 - [ ] Enable santa client auth
   - [ ] Enable code in upvote (ValidateClient)
@@ -21,3 +23,15 @@
 - [ ] Prevent upvote controlling client mode: https://github.com/google/upvote/issues/11
 - [ ] Fix Awaiting Votes view: https://github.com/google/upvote/issues/10
 - [ ] FBN Enhancements: https://github.com/google/upvote/issues/24
+
+## Emergency instructions
+### Disable Santa Locally
+> sudo launchctl unload /Library/LaunchDaemons/com.google.santad.plist
+
+### Rolling back DB
+Backups are done bi-weekly: https://github.com/farmersbusinessnetwork/upvote/blob/master/upvote/gae/cron.yaml#L23
+
+To roll back go to: https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote
+
+### Rolling back version
+You can have multiple versions deployed.  In order to deploy a version
