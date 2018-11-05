@@ -56,7 +56,7 @@ https://santaupvote.appspot.com/api/web/settings/FailsafeAdministrators
 - [ ] How to work with service account: https://github.com/google/upvote/issues/16
 - [ ] Prevent upvote controlling client mode: https://github.com/google/upvote/issues/11
 - [ ] FBN Enhancements: https://github.com/google/upvote/issues/24
-- [ ] Getting timeout errors: 
+- [ ] Getting timeout errors: https://github.com/google/upvote/issues/32
 
 ## Emergency instructions
 ### Disable Santa Locally
