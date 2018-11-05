@@ -4,6 +4,40 @@
 - https://santa.readthedocs.io/en/latest/
 
 ## Upvote
+
+### Backup/Restore
+We're currently doing bi-weekly backups, configured via `cron.yaml`.  In order to see, and restore a backup go to https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote, and then click `Open Datastore Admin`.  There you can see a list of the backups and restore any of them
+
+### Diffing against google/upvote/master
+> https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:master
+
+replace the sha1 with the last merged sha1
+
+### Setting up your local gcloud
+```
+gcloud auth login
+gcloud config set account [YOUR_FBN_EMAIL]
+gcloud config set project santaupvote
+```
+
+### Deploying
+Replacing default "auto" version:
+> fbn/deploy.py
+
+With custom version:
+> fbn/deploy.py --version v2
+
+NOTE: If you deploy with a custom version, you need to migrate/split clients to the new version: https://console.cloud.google.com/appengine/versions?organizationId=485344983296&project=santaupvote&serviceId=santa-api&versionssize=50
+
+### Cleaning build directory
+> bazel clean --expunge
+
+### Example API endpoints
+https://santaupvote.appspot.com/api/web/votes/query
+https://santaupvote.appspot.com/api/web/users/query
+https://santaupvote.appspot.com/api/web/alerts/APPLIST/ALL
+https://santaupvote.appspot.com/api/web/settings/FailsafeAdministrators
+
 ## Auth TODO
 - [ ] Enable santa client auth
   - [ ] Enable code in upvote (ValidateClient)
@@ -21,8 +55,8 @@
 - [ ] Getting XSRF errors: https://github.com/google/upvote/issues/15
 - [ ] How to work with service account: https://github.com/google/upvote/issues/16
 - [ ] Prevent upvote controlling client mode: https://github.com/google/upvote/issues/11
-- [ ] Fix Awaiting Votes view: https://github.com/google/upvote/issues/10
 - [ ] FBN Enhancements: https://github.com/google/upvote/issues/24
+- [ ] Getting timeout errors: 
 
 ## Emergency instructions
 ### Disable Santa Locally
@@ -34,4 +68,4 @@ Backups are done bi-weekly: https://github.com/farmersbusinessnetwork/upvote/blo
 To roll back go to: https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote
 
 ### Rolling back version
-You can have multiple versions deployed.  In order to deploy a version
+You can have multiple versions deployed per deploy steps above.  In order roll back a version, you would just migrate all traffic to the old version here: https://console.cloud.google.com/appengine/versions?organizationId=485344983296&project=santaupvote&serviceId=default&versionssize=50
