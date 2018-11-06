@@ -5,6 +5,8 @@
 
 ## Upvote
 
+metrics: https://app.google.stackdriver.com/?project=santaupvote
+
 ## Tips
 | Item | HowTo |
 |------|--------|
