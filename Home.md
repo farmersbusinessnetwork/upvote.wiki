@@ -16,7 +16,7 @@ metrics: https://app.google.stackdriver.com/?project=santaupvote
 We're currently doing bi-weekly backups, configured via `cron.yaml`.  In order to see, and restore a backup go to https://console.cloud.google.com/datastore/settings?organizationId=485344983296&project=santaupvote, and then click `Open Datastore Admin`.  There you can see a list of the backups and restore any of them
 
 ### Diffing against google/upvote/master
-> https://github.com/google/upvote/compare/1acc010f9f81968fdc8a96893490797dac9b4a0e...farmersbusinessnetwork:master
+> https://github.com/google/upvote/compare/627be9243fd09f3a79f2eb7ac717b33f4d6e205f...farmersbusinessnetwork:master
 
 replace the sha1 with the last merged sha1
 
